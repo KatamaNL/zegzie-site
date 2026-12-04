@@ -40,3 +40,15 @@ a { color: var(--link); }
 .gedempt { color: var(--gedempt); }
 footer { border-top: 1px solid var(--lijn); margin-top: 2.5rem; padding-top: 1rem; color: var(--gedempt); }
 footer a { margin-right: 1.25rem; }
+.knop {
+  display: inline-block;
+  min-height: 44px;
+  padding: 0.6rem 1.25rem;
+  border-radius: 10px;
+  background: var(--link);
+  color: var(--achtergrond);
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.knop:focus-visible { outline: 3px solid var(--tekst); outline-offset: 3px; }
